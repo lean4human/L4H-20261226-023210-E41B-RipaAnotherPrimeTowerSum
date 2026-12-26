@@ -1,0 +1,99 @@
+{
+  "clauses": [
+    {
+      "excerpt": "^^ denotes tetration",
+      "id": "tower",
+      "lean_fragment": "hyperoperation 4 x y",
+      "source": "README.md"
+    },
+    {
+      "excerpt": "x^^y + y^^x",
+      "id": "swap",
+      "lean_fragment": "hyperoperation 4 x y + hyperoperation 4 y x",
+      "source": "README.md"
+    },
+    {
+      "excerpt": "x and y are integers greater than 1",
+      "id": "domain",
+      "lean_fragment": "∃ x y : ℕ, 2 ≤ x ∧ 2 ≤ y ∧ interchangedTowerSum x y = n",
+      "source": "README.md"
+    },
+    {
+      "excerpt": "another prime term exists",
+      "id": "exists",
+      "lean_fragment": "∃ p : ℕ, isInterchangedSum p ∧ p.Prime",
+      "source": "README.md"
+    },
+    {
+      "excerpt": "43 is the only known prime",
+      "id": "different",
+      "lean_fragment": "p ≠ 43",
+      "source": "README.md"
+    }
+  ],
+  "environment": {
+    "lean_toolchain": "leanprover/lean4:v4.35.0",
+    "mathlib_revision": "56a005855ea17e0b0958f73ec801ae140b0a1679"
+  },
+  "kind": "open-question",
+  "producer_operation": "site-publication-f785fc4830ceeb2cc0e11ab529e251b5a7449de6",
+  "reading": {
+    "en": {
+      "contribution": "This isolates the prime question when each tower takes the other tower’s base as its own height.",
+      "credit": "Marco Ripà first asked the question in his entry on prime sums of two towers and repeated it in the entry devoted to interchanging height and base.",
+      "motivation": "The towers built from two and three give a prime. Swapping the two inputs back leaves the sum unchanged. Can the value itself change and remain prime?",
+      "statement": "Do there exist integers $x,y\\ge2$ for which the sum of power towers $T(x,y)+T(y,x)$ is prime and differs from $43$?",
+      "title": "Is there a prime other than forty-three among the sums of two power towers with base and height interchanged"
+    },
+    "zh": {
+      "contribution": "这个问题要求每座幂塔的高度恰好是另一座幂塔的底数，在此限制下寻找另一个素数。",
+      "credit": "Marco Ripà 先在讨论两座幂塔相加得到素数的条目中提出此问，随后在专门讨论底数与高度互换的条目中再次提出。",
+      "motivation": "二和三构成的两个幂塔相加得到一个素数。调换两个输入只会把两个加数对调。还能得到另一个素数吗？",
+      "statement": "是否存在整数 $x,y\\ge2$，使得幂塔和 $T(x,y)+T(y,x)$ 是异于 $43$ 的素数？",
+      "title": "底数与高度互换的两个幂塔之和中是否有异于四十三的素数"
+    }
+  },
+  "repository": "lean4human/L4H-20261226-023210-E41B-RipaAnotherPrimeTowerSum",
+  "review_scope": {
+    "boundary_cases": "Inputs have no upper bound. The exclusion is on the prime itself and applies to every representation of forty three.",
+    "correspondence": {
+      "conclusion": "Some representable prime value differs from forty three.",
+      "correspondence": "Existence of a prime in the image outside the known singleton answers the question affirmatively. Its negation rules out every other prime without requiring any claim about how often the known one occurs.",
+      "definitions": "Integer inputs at least two. A tower starts at one at height zero. Rank four of the hyperoperation applies ordinary exponentiation once per level. Sum a tower and the tower obtained by interchanging the two inputs.",
+      "hypotheses": "For integers $b\\ge2$ put $T(b,0)=1$ and $T(b,h+1)=b^{T(b,h)}$ for $h\\ge0$. For integers $x,y\\ge2$ let $S(x,y)=T(x,y)+T(y,x)$. List the distinct values of $S$ in increasing order starting at index $1$. The two inputs may coincide.",
+      "reviewer": "site-review-qV6QjMxFJ1A-6lhAqouffsHg8JlSFvWjVgD_up487fs",
+      "scope": "Inputs have no upper bound. The exclusion is on the prime itself and applies to every representation of forty three.",
+      "source_statement": "Do there exist integers $x,y\\ge2$ for which the sum of power towers $T(x,y)+T(y,x)$ is prime and differs from $43$?"
+    },
+    "dependencies": "Rank four hyperoperation, natural powers, addition, order, finite sets and natural primality.",
+    "domains": "Integer inputs at least two. A tower starts at one at height zero. Rank four of the hyperoperation applies ordinary exponentiation once per level. Sum a tower and the tower obtained by interchanging the two inputs.",
+    "nonvacuity": "Two and two give eight. Two and three give sixteen plus twenty seven. Both are allowed pairs in the same image.",
+    "preparer": "site-publication-f785fc4830ceeb2cc0e11ab529e251b5a7449de6",
+    "reviewer": "site-review-qV6QjMxFJ1A-6lhAqouffsHg8JlSFvWjVgD_up487fs",
+    "source_sha256": "a948ff663a150474c8cbb4dc44ebef2546c72d25eab8054e12d692befcc16123",
+    "target_digest": "b275629192c7f35a75c902a5c0943d34afb134a475e139daa55b476a19ef1ee8"
+  },
+  "schema": "mathesis.paper-target-proposal.v1",
+  "source": {
+    "authors": [
+      "Marco Ripà"
+    ],
+    "locator": "Marco Ripà, OEIS A398339, revision twenty three, lines three through six, question about another prime.",
+    "path": "README.md",
+    "prior_credit": "Marco Ripà first asked the question in his entry on prime sums of two towers and repeated it in the entry devoted to interchanging height and base.",
+    "revision": "f785fc4830ceeb2cc0e11ab529e251b5a7449de6",
+    "sha256": "a948ff663a150474c8cbb4dc44ebef2546c72d25eab8054e12d692befcc16123"
+  },
+  "source_digest": "a948ff663a150474c8cbb4dc44ebef2546c72d25eab8054e12d692befcc16123",
+  "sources": {
+    "README.md": {
+      "sha256": "a948ff663a150474c8cbb4dc44ebef2546c72d25eab8054e12d692befcc16123"
+    }
+  },
+  "target": {
+    "lean": "import Mathlib.Data.Nat.Hyperoperation\nimport Mathlib.Data.Nat.Prime.Defs\n\ndef interchangedTowerSum (x y : ℕ) : ℕ :=\n  hyperoperation 4 x y + hyperoperation 4 y x\n\ndef isInterchangedSum (n : ℕ) : Prop :=\n  ∃ x y : ℕ, 2 ≤ x ∧ 2 ≤ y ∧ interchangedTowerSum x y = n\n\ndef wishpool_target_prop : Prop :=\n  ∃ p : ℕ, isInterchangedSum p ∧ p.Prime ∧ p ≠ 43\n",
+    "state": "preparing",
+    "target_digest": "b275629192c7f35a75c902a5c0943d34afb134a475e139daa55b476a19ef1ee8"
+  },
+  "target_id": "proposition"
+}
