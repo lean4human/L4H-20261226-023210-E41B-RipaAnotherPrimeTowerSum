@@ -9,5 +9,33 @@
   "harness_revision": "c3cc674c329f4bbd68aeccbe70e4f853dbaeba06",
   "repository": "lean4human/L4H-20261226-023210-E41B-RipaAnotherPrimeTowerSum",
   "schema": "mathesis.paper-targets.v1",
-  "targets": {}
+  "targets": {
+    "proposition": {
+      "kind": "open-question",
+      "state": "preparing",
+      "target_digest": "b275629192c7f35a75c902a5c0943d34afb134a475e139daa55b476a19ef1ee8",
+      "source": {
+        "revision": "f785fc4830ceeb2cc0e11ab529e251b5a7449de6",
+        "path": "README.md",
+        "sha256": "a948ff663a150474c8cbb4dc44ebef2546c72d25eab8054e12d692befcc16123",
+        "authors": [
+          "Marco Ripà"
+        ],
+        "locator": "Marco Ripà, OEIS A398339, revision twenty three, lines three through six, question about another prime.",
+        "prior_credit": "Marco Ripà first asked the question in his entry on prime sums of two towers and repeated it in the entry devoted to interchanging height and base."
+      },
+      "reading": {
+        "en": {
+          "statement": "Do there exist integers $x,y\\ge2$ for which the sum of power towers $T(x,y)+T(y,x)$ is prime and differs from $43$?",
+          "title": "Is there a prime other than forty-three among the sums of two power towers with base and height interchanged",
+          "value": "This isolates the prime question when each tower takes the other tower’s base as its own height."
+        },
+        "zh": {
+          "statement": "是否存在整数 $x,y\\ge2$，使得幂塔和 $T(x,y)+T(y,x)$ 是异于 $43$ 的素数？",
+          "title": "底数与高度互换的两个幂塔之和中是否有异于四十三的素数",
+          "value": "这个问题要求每座幂塔的高度恰好是另一座幂塔的底数，在此限制下寻找另一个素数。"
+        }
+      }
+    }
+  }
 }
